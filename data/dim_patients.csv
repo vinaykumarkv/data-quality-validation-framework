@@ -1,0 +1,5 @@
+patient_id,age_group,gender,condition
+101,20-29,M,diabetes
+102,30-39,F,hypertension
+103,40-49,M,asthma
+104,50-59,F,diabetes
